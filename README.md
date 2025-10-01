@@ -8,8 +8,8 @@
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/GeorgievIliyan/password_generator](https://github.com/GeorgievIliyan/password_generator)
-    cd password_generator
+    git clone [https://github.com/GeorgievIliyan/shortener_console](https://github.com/GeorgievIliyan/shortener_console)
+    cd shortener_console
     ```
 
 2.  **Create and activate a virtual environment (recommended):**
@@ -24,7 +24,7 @@
     ```
 
 3.  **Install dependencies:**
-    If your application uses external libraries, ensure they are listed in `requirements.txt` and run:
+    Just run:
     ```bash
     pip install -r requirements.txt
     ```
