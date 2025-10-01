@@ -8,7 +8,7 @@
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/GeorgievIliyan/shortener_console](https://github.com/GeorgievIliyan/shortener_console)
+    git clone https://github.com/GeorgievIliyan/shortener_console
     cd shortener_console
     ```
 
